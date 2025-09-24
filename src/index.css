@@ -1,0 +1,4 @@
+/* extra tiny tweaks; most styling uses Tailwind classes */
+html, body, #root {
+  height: 100%;
+}
